@@ -1,5 +1,3 @@
-select * FROM class_room
-
 #Select Distinct & Renaming/Alias: Write a query to retrieve all unique course identifiers from the class_room table, and use an alias to rename the output column to Unique_Courses. 
 select Distinct course as Unique_Courses
 from class_room;
